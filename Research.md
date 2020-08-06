@@ -107,7 +107,7 @@ This is a list of papers, talks and similar research on static analysis.
 
 ## Talks
 
-- [X] Clang MapReduce -- Automatic C++ Refactoring at Google Scale
-- [X] Easy Abstract Interpretation with SPARTA _by Arnaud Venet and Jez Ng_
-- [X] Finding bugs without running or even looking at code _by Jay Parlar_
-- [X] Parser Parser Combinators for Program Transformation _by Rijnard van Tonder_
+- [X] [Clang MapReduce -- Automatic C++ Refactoring at Google Scale](https://www.youtube.com/watch?v=mVbDzTM21BQ)
+- [X] [Easy Abstract Interpretation with SPARTA _by Arnaud Venet and Jez Ng_](https://www.youtube.com/watch?v=_fA7vkVJhF8)
+- [X] [Finding bugs without running or even looking at code _by Jay Parlar_](https://www.youtube.com/watch?v=FvNRlE4E9QQ)
+- [X] [Parser Parser Combinators for Program Transformation _by Rijnard van Tonder_](https://www.youtube.com/watch?v=JMZLBB_BFNg)
