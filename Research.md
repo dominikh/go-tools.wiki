@@ -17,11 +17,14 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] A Survey of Symbolic Execution Techniques _by Roberto Baldoni et al_
 - [X] At Ease with Your Warnings: The Principles of the Salutogenesis Model Applied to Automatic Static Analysis _by Jan-Peter Ostberg and Stefan Wagner_
 - [X] A unified approach to global program optimization _by Gary A. Kildall_
+- [ ] Automatic Construction of Sparse Data Flow Evaluation Graphs _by Ron Cytron et al_
 - [ ] Bidirectional Data Flow Analysis : Myths and Reality _by Uday P. Khedker and Dhananjay M. Dhamdhere_
 - [ ] Combining Model Checking andData-Flow Analysis by _Dirk Beyer, Sumit Gulwani, and David A. Schmidt_
 - [X] Computing Dominators and Dominance Frontiers _by Preston Briggs_
 - [X] Computing Liveness Sets for SSA-Form Programs _by Florian Brandner et al_
+- [ ] Computing Liveness Sets for SSA-Form Programs _by Florian Brandner et al_
 - [X] Constant Propagation with Conditional Branches _by Mark N. Wegman and F. Kenneth Zadeck_
+- [ ] Control-Flow Analysis with SAT Solvers _by Steven Lyde and Matthew Might_
 - [X] Debugging Static Analysis _by Lisa Nguyen Quang Do et al_
 - [ ] DPVIS– A Tool to Visualize the Structure of SAT Instances _by Carsten Sinz and Edda-Maria Dieringer_
 - [ ] DUCKEE GO: Dynamic and User-friendly ConcoliK Execution Engine in GO _by Christopher Shao et al_
@@ -32,6 +35,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [X] Efficient SSI Conversion _by André Luiz C. Tavares et al_
 - [ ] Evaluating “find a path” reachability queries _by Panagiotis Bouros et al_
 - [ ] Exploiting Postdominance for Speculative Parallelization _by Mayank Agarwhal_
+- [ ] Extended SSA Numbering: Introducing SSA Properties to Languages with Multi-level Pointers _by Christopher Lapkowski and Laurie J. Hendren_
 - [ ] Fast Liveness Checking for SSA-Form Programs _by Benoit Boissinot et al_
 - [X] Finding Dominators in Practice _by Loukas Georgiadis et al_
 - [ ] FUZZIFICATION: Anti-Fuzzing Techniques _by Jinho Jung_
@@ -45,7 +49,11 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Interference Graphs for Procedures in Static Single Information Form are Interval Graphs _by Philip Brisk and Majid Sarrafzadeh_
 - [ ] Introduction to set constraint-based program analysis _by Alexander Aiken_
 - [ ] Making Context-sensitive Points-to Analysis with Heap Cloning Practical For The Real World by _Chris Lattner et al_
+- [ ] Memory SSA - A Unified Approach for Sparsely Representing Memory Operations _by Diego Novillo_
 - [X] Modern Code Review: A Case Study at Google _by Caitlin Sadowski et al_
+- [ ] On Benchmarking the Capability of Symbolic Execution Tools with Logic Bombs _by Hui Xu et al_
+- [ ] On Loops, Dominators, and Dominance Frontiers _by G. Ramalingam_
+- [ ] On the Impact of Programming Languages on Code Quality
 - [X] Path-Sensitive Data Flow Analysis Simplified _by Kirsten Winter et al_
 - [ ] Program Analysis and Specialization for the C Programming Language _by Lars Ole Andersen_
 - [ ] Program Analysis as Constraint Solving _by Sumit Gulwani et al_
@@ -69,9 +77,13 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Symbolic Execution with Mixed Concrete-Symbolic Solving _by Corina S. Pasareanu et al_
 - [ ] Tainted Flow Analysis on e-SSA-Form Programs _by Andrei Rimsa et al_
 - [X] Taming the Static Analysis Beast _by John Toman and Dan Grossman_
+- [ ] Testing Source Code with the Logic Programming Language Prolog _by Thomas Handwerker_
+- [ ] The Hot Path SSA Form: Extending the Static Single Assignment Form for Speculative Optimizations _by Subhajit Roy and Y. N. Srikant_
 - [X] The LLVM Instruction Set and Compilation Strategy _by Chris Lattner and Vikram Adve_
+- [ ] The new intraprocedural Scalar Replacement of Aggregates _by Martin Jambor_
 - [X] The Static Single Information Form _by C. Scott Ananian_
 - [X] Tricorder: Building a Program Analysis Ecosystem _by Caitlin Sadowski et al_
+- [ ] Using Static-Single-Information-Form for SCAD code generation _by Alexander Schneiders_
 - [ ] What Developers Want and Need from Program Analysis: An Empirical Study _by Maria Christakis and Christian Bird_
 
 ## Books
