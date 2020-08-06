@@ -45,6 +45,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Go-Sanitizer: Bug-Oriented Assertion Generation for Golang _by Cong Wang et al_
 - [ ] GPU-Accelerated Fixpoint Algorithms for Faster Compiler Analyses _by Thorsten Blaß and Michael Philippsen_
 - [X] Hoopl: A Modular, Reusable Library for Dataflow Analysis and Transformation _by Norman Ramsey et al_
+- [ ] How Developers Engage with Static Analysis Tools in Different Contexts _by Carmine Vassallo et al_
 - [ ] Implementation Techniques for EfficientData-Flow Analysis of Large Programs _by Darren C. Atkinson and William G. Griswold_
 - [ ] Improving Switch Lowering for The LLVM Compiler System _by Anton Korobeynikov_
 - [X] In Defense of Unsoundness _by Ben Livshits et al_
@@ -95,6 +96,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [X] Tricorder: Building a Program Analysis Ecosystem _by Caitlin Sadowski et al_
 - [ ] Using Static-Single-Information-Form for SCAD code generation _by Alexander Schneiders_
 - [ ] What Developers Want and Need from Program Analysis: An Empirical Study _by Maria Christakis and Christian Bird_
+- [ ] Why Don't Software Developers Use Static Analysis Tools to Find Bugs? _by Brittany Johnson et al_
 
 ## Books
 
