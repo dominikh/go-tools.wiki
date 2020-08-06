@@ -46,6 +46,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] GPU-Accelerated Fixpoint Algorithms for Faster Compiler Analyses _by Thorsten Blaß and Michael Philippsen_
 - [X] Hoopl: A Modular, Reusable Library for Dataflow Analysis and Transformation _by Norman Ramsey et al_
 - [ ] How Developers Engage with Static Analysis Tools in Different Contexts _by Carmine Vassallo et al_
+- [ ] How Many of All Bugs Do We Find? A Study of Static Bug Detectors _by Andrew Habib and Michael Pradel_
 - [ ] Implementation Techniques for EfficientData-Flow Analysis of Large Programs _by Darren C. Atkinson and William G. Griswold_
 - [ ] Improving Switch Lowering for The LLVM Compiler System _by Anton Korobeynikov_
 - [X] In Defense of Unsoundness _by Ben Livshits et al_
@@ -57,6 +58,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Memory SSA - A Unified Approach for Sparsely Representing Memory Operations _by Diego Novillo_
 - [X] Modern Code Review: A Case Study at Google _by Caitlin Sadowski et al_
 - [ ] Monotone Data Flow Analysis Frameworks _by John B. Kam and Jeffrey D. Ullman_
+- [ ] Nesting of Reducible and Irreducible Loops _by Paul Havlak_
 - [ ] On Benchmarking the Capability of Symbolic Execution Tools with Logic Bombs _by Hui Xu et al_
 - [ ] Online algorithms for partially ordered sets _by Mikko Herranen_
 - [ ] On Loops, Dominators, and Dominance Frontiers _by G. Ramalingam_
@@ -66,10 +68,12 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Path-Tree: An Efficient Reachability Indexing Scheme for Large Directed Graphs _by Ruoming Jin et al_
 - [ ] Program Analysis and Specialization for the C Programming Language _by Lars Ole Andersen_
 - [ ] Program Analysis as Constraint Solving _by Sumit Gulwani et al_
+- [ ] Reachability Queries in Very Large Graphs: A Fast Refined Online Search Approach _by Rene R. Veloso et al_
 - [ ] REIL: A platform-independent intermediate representation of disassembled code for static code analysis _by Thomas Dullien and Sebastian Porst_
 - [ ] Rethinking Soot for Summary-Based Whole-Program Analysis _by Dacong Yan et al_
 - [X] SafeStrings - Representing Strings as Structured Data _by David Kelly et al_
 - [ ] SAIL: Static Analysis Intermediate Language with a Two-Level Representation _by Isil Dillig et al_
+- [ ] Scheduling Series-Parallel Task Graphs to Minimize Peak Memory _by Enver Kayaaslan et al_
 - [X] Shimple: An Investigation of Static Single Assignment Form _by Navindra Umanee_
 - [ ] Simple and Efficient Construction of Static Single Assignment Form _by Matthias Braun et al_
 - [ ] Single-Pass Generation of Static Single-Assignment Form for Structured Languages _by Marc M. Brandis and Hanspeter Mössenböck_
