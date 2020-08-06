@@ -23,38 +23,66 @@ This is a list of papers, talks and similar research on static analysis.
 - [X] Computing Liveness Sets for SSA-Form Programs _by Florian Brandner et al_
 - [X] Constant Propagation with Conditional Branches _by Mark N. Wegman and F. Kenneth Zadeck_
 - [X] Debugging Static Analysis _by Lisa Nguyen Quang Do et al_
+- [ ] DPVIS– A Tool to Visualize the Structure of SAT Instances _by Carsten Sinz and Edda-Maria Dieringer_
 - [ ] DUCKEE GO: Dynamic and User-friendly ConcoliK Execution Engine in GO _by Christopher Shao et al_
+- [ ] Efficient and Effective Handling of Exceptions in Java Points-To Analysis _by George Kastrinis and Yannis Smaragdakis_
+- [ ] Efficient Graph Reachability Query Answering using Tree Decomposition _by Fang Wei_
+- [ ] Efficiently Computing Static Single Assignment Form and the Control Dependence Graph _by Ron Cytron et al_
 - [X] Efficiently Computing the Static Single Information Form _by Jeremy Singer_
 - [X] Efficient SSI Conversion _by André Luiz C. Tavares et al_
+- [ ] Evaluating “find a path” reachability queries _by Panagiotis Bouros et al_
+- [ ] Exploiting Postdominance for Speculative Parallelization _by Mayank Agarwhal_
 - [ ] Fast Liveness Checking for SSA-Form Programs _by Benoit Boissinot et al_
 - [X] Finding Dominators in Practice _by Loukas Georgiadis et al_
+- [ ] FUZZIFICATION: Anti-Fuzzing Techniques _by Jinho Jung_
+- [ ] Go-Sanitizer: Bug-Oriented Assertion Generation for Golang _by Cong Wang et al_
+- [ ] GPU-Accelerated Fixpoint Algorithms for Faster Compiler Analyses _by Thorsten Blaß and Michael Philippsen_
 - [X] Hoopl: A Modular, Reusable Library for Dataflow Analysis and Transformation _by Norman Ramsey et al_
+- [ ] Implementation Techniques for EfficientData-Flow Analysis of Large Programs _by Darren C. Atkinson and William G. Griswold_
+- [ ] Improving Switch Lowering for The LLVM Compiler System _by Anton Korobeynikov_
 - [X] In Defense of Unsoundness _by Ben Livshits et al_
+- [ ] Infeasible Paths Detection Using Static Analysis _by Burhan Barhoush and Izzat Alsmadi_
+- [ ] Interference Graphs for Procedures in Static Single Information Form are Interval Graphs _by Philip Brisk and Majid Sarrafzadeh_
 - [ ] Introduction to set constraint-based program analysis _by Alexander Aiken_
 - [ ] Making Context-sensitive Points-to Analysis with Heap Cloning Practical For The Real World by _Chris Lattner et al_
 - [X] Modern Code Review: A Case Study at Google _by Caitlin Sadowski et al_
 - [X] Path-Sensitive Data Flow Analysis Simplified _by Kirsten Winter et al_
 - [ ] Program Analysis and Specialization for the C Programming Language _by Lars Ole Andersen_
+- [ ] Program Analysis as Constraint Solving _by Sumit Gulwani et al_
 - [ ] REIL: A platform-independent intermediate representation of disassembled code for static code analysis _by Thomas Dullien and Sebastian Porst_
 - [ ] Rethinking Soot for Summary-Based Whole-Program Analysis _by Dacong Yan et al_
 - [X] SafeStrings - Representing Strings as Structured Data _by David Kelly et al_
+- [ ] SAIL: Static Analysis Intermediate Language with a Two-Level Representation _by Isil Dillig et al_
 - [X] Shimple: An Investigation of Static Single Assignment Form _by Navindra Umanee_
-- [ ] Simple and Efficient Construction of Static SingleAssignment Form _by Matthias Braun et al_
+- [ ] Simple and Efficient Construction of Static Single Assignment Form _by Matthias Braun et al_
+- [ ] Sound Control-Flow Graph Extraction for Java Programs with Exceptions _by Afshin Amighi et al_
 - [X] Sparse Bidirectional DataFlow Analysis as a Basis for Type Inference _by Jeremy Singer_
 - [X] Sparse Dataflow Analysis with Pointers and Reachability _by Magnus Madsen and Anders Møller_
 - [X] SSI Extends SSA _by Jeremy Singer_
 - [X] SSI revisited: A Program Representation for Sparse Data-flow Analyses _by Andrew Tavares et al_
 - [X] SSI Revisited _by Benoit Boissinot, Philip Brisk, Alain Darte, Fabrice Rastello_
+- [ ] Static Analysis Techniques and Tools: A Systematic Mapping Study
 - [X] Static program analysis based on virtual register renaming _by Jeremy Singer_
-- [X] Static Single Assignment Book _by lots of authors_
 - [X] Static Single Information Form _by C. Scott Ananian and Martin Rinard_
+- [ ] Static Single Information from a Functional Perspective _by Jeremy Singer_
+- [ ] SVF: Interprocedural Static Value-Flow Analysis in LLVM _by Yulei Sui and Jingling Xue_
+- [ ] Symbolic Execution with Mixed Concrete-Symbolic Solving _by Corina S. Pasareanu et al_
+- [ ] Tainted Flow Analysis on e-SSA-Form Programs _by Andrei Rimsa et al_
 - [X] Taming the Static Analysis Beast _by John Toman and Dan Grossman_
 - [X] The LLVM Instruction Set and Compilation Strategy _by Chris Lattner and Vikram Adve_
 - [X] The Static Single Information Form _by C. Scott Ananian_
 - [X] Tricorder: Building a Program Analysis Ecosystem _by Caitlin Sadowski et al_
+- [ ] What Developers Want and Need from Program Analysis: An Empirical Study _by Maria Christakis and Christian Bird_
 
-# Talks
-- [X] Parser Parser Combinators for Program Transformation _by Rijnard van Tonder_
-- [X] Finding bugs without running or even looking at code _by Jay Parlar_
-- [X] Easy Abstract Interpretation with SPARTA _by Arnaud Venet and Jez Ng_
+## Books
+
+- [ ] Static Program Analysis _by Anders Møller and Michael I. Schwartzbach_
+- [X] Static Single Assignment Book _by lots of authors_
+- [ ] Value-Range Analysis of C Programs _by Axel Simon_
+
+## Talks
+
 - [X] Clang MapReduce -- Automatic C++ Refactoring at Google Scale
+- [X] Easy Abstract Interpretation with SPARTA _by Arnaud Venet and Jez Ng_
+- [X] Finding bugs without running or even looking at code _by Jay Parlar_
+- [X] Parser Parser Combinators for Program Transformation _by Rijnard van Tonder_
