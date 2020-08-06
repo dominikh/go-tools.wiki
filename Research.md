@@ -12,6 +12,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] A Fast and Low-Overhead Technique toSecure Programs Against Integer Overflows _by Raphael Ernani Rodrigues et al_
 - [ ] An Efficient Method of Computing Static Single Assignment Form _by Ron Cytron et al_
 - [ ] An Incremental Points-to Analysis with CFL-Reachability _by Yi Lu, Lei Shang et al_
+- [ ] An introduction to abstract interpretation _by Samson Abramsky and Chris Hankin_
 - [X] A Simple, Fast Dominance Algorithm _by Keith D. Cooper et al_
 - [ ] A staged static program analysis to improve the performance of runtime monitoring _by Eric Bodden et al_
 - [ ] A Survey of Symbolic Execution Techniques _by Roberto Baldoni et al_
@@ -25,6 +26,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Computing Liveness Sets for SSA-Form Programs _by Florian Brandner et al_
 - [X] Constant Propagation with Conditional Branches _by Mark N. Wegman and F. Kenneth Zadeck_
 - [ ] Control-Flow Analysis with SAT Solvers _by Steven Lyde and Matthew Might_
+- [ ] Datalog for Static Analysis _by Ben Greenman_
 - [X] Debugging Static Analysis _by Lisa Nguyen Quang Do et al_
 - [ ] DPVIS– A Tool to Visualize the Structure of SAT Instances _by Carsten Sinz and Edda-Maria Dieringer_
 - [ ] DUCKEE GO: Dynamic and User-friendly ConcoliK Execution Engine in GO _by Christopher Shao et al_
@@ -38,6 +40,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Extended SSA Numbering: Introducing SSA Properties to Languages with Multi-level Pointers _by Christopher Lapkowski and Laurie J. Hendren_
 - [ ] Fast Liveness Checking for SSA-Form Programs _by Benoit Boissinot et al_
 - [X] Finding Dominators in Practice _by Loukas Georgiadis et al_
+- [ ] Function Outlining _by Peng Zhao and José Nelson Amaral_
 - [ ] FUZZIFICATION: Anti-Fuzzing Techniques _by Jinho Jung_
 - [ ] Go-Sanitizer: Bug-Oriented Assertion Generation for Golang _by Cong Wang et al_
 - [ ] GPU-Accelerated Fixpoint Algorithms for Faster Compiler Analyses _by Thorsten Blaß and Michael Philippsen_
@@ -47,14 +50,19 @@ This is a list of papers, talks and similar research on static analysis.
 - [X] In Defense of Unsoundness _by Ben Livshits et al_
 - [ ] Infeasible Paths Detection Using Static Analysis _by Burhan Barhoush and Izzat Alsmadi_
 - [ ] Interference Graphs for Procedures in Static Single Information Form are Interval Graphs _by Philip Brisk and Majid Sarrafzadeh_
+- [ ] Introduction to Abstract Interpretation _by Bruno Blanchet_
 - [ ] Introduction to set constraint-based program analysis _by Alexander Aiken_
 - [ ] Making Context-sensitive Points-to Analysis with Heap Cloning Practical For The Real World by _Chris Lattner et al_
 - [ ] Memory SSA - A Unified Approach for Sparsely Representing Memory Operations _by Diego Novillo_
 - [X] Modern Code Review: A Case Study at Google _by Caitlin Sadowski et al_
+- [ ] Monotone Data Flow Analysis Frameworks _by John B. Kam and Jeffrey D. Ullman_
 - [ ] On Benchmarking the Capability of Symbolic Execution Tools with Logic Bombs _by Hui Xu et al_
+- [ ] Online algorithms for partially ordered sets _by Mikko Herranen_
 - [ ] On Loops, Dominators, and Dominance Frontiers _by G. Ramalingam_
 - [ ] On the Impact of Programming Languages on Code Quality
+- [ ] Optimization in Static Single Assignment Form
 - [X] Path-Sensitive Data Flow Analysis Simplified _by Kirsten Winter et al_
+- [ ] Path-Tree: An Efficient Reachability Indexing Scheme for Large Directed Graphs _by Ruoming Jin et al_
 - [ ] Program Analysis and Specialization for the C Programming Language _by Lars Ole Andersen_
 - [ ] Program Analysis as Constraint Solving _by Sumit Gulwani et al_
 - [ ] REIL: A platform-independent intermediate representation of disassembled code for static code analysis _by Thomas Dullien and Sebastian Porst_
@@ -63,6 +71,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] SAIL: Static Analysis Intermediate Language with a Two-Level Representation _by Isil Dillig et al_
 - [X] Shimple: An Investigation of Static Single Assignment Form _by Navindra Umanee_
 - [ ] Simple and Efficient Construction of Static Single Assignment Form _by Matthias Braun et al_
+- [ ] Single-Pass Generation of Static Single-Assignment Form for Structured Languages _by Marc M. Brandis and Hanspeter Mössenböck_
 - [ ] Sound Control-Flow Graph Extraction for Java Programs with Exceptions _by Afshin Amighi et al_
 - [X] Sparse Bidirectional DataFlow Analysis as a Basis for Type Inference _by Jeremy Singer_
 - [X] Sparse Dataflow Analysis with Pointers and Reachability _by Magnus Madsen and Anders Møller_
@@ -81,6 +90,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] The Hot Path SSA Form: Extending the Static Single Assignment Form for Speculative Optimizations _by Subhajit Roy and Y. N. Srikant_
 - [X] The LLVM Instruction Set and Compilation Strategy _by Chris Lattner and Vikram Adve_
 - [ ] The new intraprocedural Scalar Replacement of Aggregates _by Martin Jambor_
+- [ ] The SSA Representation Framework: Semantics, Analyses and GCC Implementation _by Sebastian Pop_
 - [X] The Static Single Information Form _by C. Scott Ananian_
 - [X] Tricorder: Building a Program Analysis Ecosystem _by Caitlin Sadowski et al_
 - [ ] Using Static-Single-Information-Form for SCAD code generation _by Alexander Schneiders_
@@ -91,6 +101,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Static Program Analysis _by Anders Møller and Michael I. Schwartzbach_
 - [X] Static Single Assignment Book _by lots of authors_
 - [ ] Value-Range Analysis of C Programs _by Axel Simon_
+- [ ] Data Flow Analysis - Theory and Practice _by Uday P. Khedker et al_
 
 ## Talks
 
