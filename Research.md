@@ -23,7 +23,6 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Combining Model Checking and Data-Flow Analysis by _Dirk Beyer, Sumit Gulwani, and David A. Schmidt_
 - [X] Computing Dominators and Dominance Frontiers _by Preston Briggs_
 - [X] Computing Liveness Sets for SSA-Form Programs _by Florian Brandner et al_
-- [ ] Computing Liveness Sets for SSA-Form Programs _by Florian Brandner et al_
 - [X] Constant Propagation with Conditional Branches _by Mark N. Wegman and F. Kenneth Zadeck_
 - [ ] Control-Flow Analysis with SAT Solvers _by Steven Lyde and Matthew Might_
 - [ ] Datalog for Static Analysis _by Ben Greenman_
