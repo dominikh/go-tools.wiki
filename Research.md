@@ -5,11 +5,11 @@ This is a list of papers, talks and similar research on static analysis.
 - [X] ABCD: Eliminating Array Bounds Checks on Demand _by Rastislav Bodik et al_
 - [X] Abstract Interpretation and Abstract Domains _by Stefan Bygde_
 - [X] Abstract Interpretation: A unified lattice model for static analysis of programs by construction or approximation of fixpoints _by Patrick Cousot and Radhia Cousot_
-- [X] Accurate Static Branch Predictionby Value Range Propagation _by Jason R. C. Patterson_
+- [X] Accurate Static Branch Prediction by Value Range Propagation _by Jason R. C. Patterson_
 - [ ] A CIL Tutorial _by Zachary Anderson_
 - [X] A Dataflow Framework for Java _by Stefan Heule and Charlie Garrett_
 - [X] Adding Static Single Information Form to LLVM _by Andre Luiz Camargos Tavares_
-- [ ] A Fast and Low-Overhead Technique toSecure Programs Against Integer Overflows _by Raphael Ernani Rodrigues et al_
+- [ ] A Fast and Low-Overhead Technique to Secure Programs Against Integer Overflows _by Raphael Ernani Rodrigues et al_
 - [ ] An Efficient Method of Computing Static Single Assignment Form _by Ron Cytron et al_
 - [ ] An Incremental Points-to Analysis with CFL-Reachability _by Yi Lu, Lei Shang et al_
 - [ ] An introduction to abstract interpretation _by Samson Abramsky and Chris Hankin_
@@ -20,7 +20,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [X] A unified approach to global program optimization _by Gary A. Kildall_
 - [ ] Automatic Construction of Sparse Data Flow Evaluation Graphs _by Ron Cytron et al_
 - [ ] Bidirectional Data Flow Analysis : Myths and Reality _by Uday P. Khedker and Dhananjay M. Dhamdhere_
-- [ ] Combining Model Checking andData-Flow Analysis by _Dirk Beyer, Sumit Gulwani, and David A. Schmidt_
+- [ ] Combining Model Checking and Data-Flow Analysis by _Dirk Beyer, Sumit Gulwani, and David A. Schmidt_
 - [X] Computing Dominators and Dominance Frontiers _by Preston Briggs_
 - [X] Computing Liveness Sets for SSA-Form Programs _by Florian Brandner et al_
 - [ ] Computing Liveness Sets for SSA-Form Programs _by Florian Brandner et al_
@@ -47,7 +47,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [X] Hoopl: A Modular, Reusable Library for Dataflow Analysis and Transformation _by Norman Ramsey et al_
 - [ ] How Developers Engage with Static Analysis Tools in Different Contexts _by Carmine Vassallo et al_
 - [ ] How Many of All Bugs Do We Find? A Study of Static Bug Detectors _by Andrew Habib and Michael Pradel_
-- [ ] Implementation Techniques for EfficientData-Flow Analysis of Large Programs _by Darren C. Atkinson and William G. Griswold_
+- [ ] Implementation Techniques for Efficient Data-Flow Analysis of Large Programs _by Darren C. Atkinson and William G. Griswold_
 - [ ] Improving Switch Lowering for The LLVM Compiler System _by Anton Korobeynikov_
 - [X] In Defense of Unsoundness _by Ben Livshits et al_
 - [ ] Infeasible Paths Detection Using Static Analysis _by Burhan Barhoush and Izzat Alsmadi_
