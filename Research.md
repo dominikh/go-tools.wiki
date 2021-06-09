@@ -4,6 +4,10 @@ This is a list of papers, talks and similar research on static analysis.
 
 - [ ] https://gist.github.com/MattPD/00573ee14bf85ccac6bed3c0678ddbef#file-analysis-draft-md
 
+## Topics
+
+- [ ] Variable type analysis
+
 ## Papers
 
 - [X] ABCD: Eliminating Array Bounds Checks on Demand _by Rastislav Bodik et al_
