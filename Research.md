@@ -90,7 +90,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Sound Control-Flow Graph Extraction for Java Programs with Exceptions _by Afshin Amighi et al_
 - [X] Sparse Bidirectional DataFlow Analysis as a Basis for Type Inference _by Jeremy Singer_
 - [X] Sparse Dataflow Analysis with Pointers and Reachability _by Magnus Madsen and Anders Møller_
-- [ ] Speed and Precision in Range Analysis _by Victor Hugo Sperle Campos et al_
+- [x] Speed and Precision in Range Analysis _by Victor Hugo Sperle Campos et al_
 - [X] SSI Extends SSA _by Jeremy Singer_
 - [X] SSI revisited: A Program Representation for Sparse Data-flow Analyses _by Andrew Tavares et al_
 - [X] SSI Revisited _by Benoit Boissinot, Philip Brisk, Alain Darte, Fabrice Rastello_
