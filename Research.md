@@ -76,6 +76,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Path-Tree: An Efficient Reachability Indexing Scheme for Large Directed Graphs _by Ruoming Jin et al_
 - [ ] Program Analysis and Specialization for the C Programming Language _by Lars Ole Andersen_
 - [ ] Program Analysis as Constraint Solving _by Sumit Gulwani et al_
+- [ ] Range Analysis with Abstract Interpretation _by Yury Markovskiy_
 - [ ] Reachability Queries in Very Large Graphs: A Fast Refined Online Search Approach _by Rene R. Veloso et al_
 - [ ] REIL: A platform-independent intermediate representation of disassembled code for static code analysis _by Thomas Dullien and Sebastian Porst_
 - [ ] Rethinking Soot for Summary-Based Whole-Program Analysis _by Dacong Yan et al_
@@ -100,6 +101,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Tainted Flow Analysis on e-SSA-Form Programs _by Andrei Rimsa et al_
 - [X] Taming the Static Analysis Beast _by John Toman and Dan Grossman_
 - [ ] Testing Source Code with the Logic Programming Language Prolog _by Thomas Handwerker_
+- [ ] The Design and Implementation of a Non-Iterative Range Analysis Algorithm on a Production Compiler _by Douglas do Couto Teixeira and Fernando Magno Quintao Pereira_
 - [ ] The Hot Path SSA Form: Extending the Static Single Assignment Form for Speculative Optimizations _by Subhajit Roy and Y. N. Srikant_
 - [X] The LLVM Instruction Set and Compilation Strategy _by Chris Lattner and Vikram Adve_
 - [ ] The new intraprocedural Scalar Replacement of Aggregates _by Martin Jambor_
