@@ -74,6 +74,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Optimization in Static Single Assignment Form
 - [X] Path-Sensitive Data Flow Analysis Simplified _by Kirsten Winter et al_
 - [ ] Path-Tree: An Efficient Reachability Indexing Scheme for Large Directed Graphs _by Ruoming Jin et al_
+- [ ] Polynomial Precise Interval Analysis Revisited _by Thomas Gawlitza et al_
 - [ ] Program Analysis and Specialization for the C Programming Language _by Lars Ole Andersen_
 - [ ] Program Analysis as Constraint Solving _by Sumit Gulwani et al_
 - [ ] Range Analysis with Abstract Interpretation _by Yury Markovskiy_
