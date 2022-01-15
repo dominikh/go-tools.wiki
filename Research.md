@@ -14,7 +14,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [X] Abstract Interpretation and Abstract Domains _by Stefan Bygde_
 - [X] Abstract Interpretation: A unified lattice model for static analysis of programs by construction or approximation of fixpoints _by Patrick Cousot and Radhia Cousot_
 - [X] Accurate Static Branch Prediction by Value Range Propagation _by Jason R. C. Patterson_
-- [ ] A Class of Polynomially Solvable Range Constraints for Interval ANalysis without Widenings and Narrowings _by Zhendong Su and David Wagner_
+- [ ] A Class of Polynomially Solvable Range Constraints for Interval Analysis without Widenings and Narrowings _by Zhendong Su and David Wagner_
 - [ ] A CIL Tutorial _by Zachary Anderson_
 - [X] A Dataflow Framework for Java _by Stefan Heule and Charlie Garrett_
 - [X] Adding Static Single Information Form to LLVM _by Andre Luiz Camargos Tavares_
