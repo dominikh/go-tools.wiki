@@ -29,6 +29,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [X] A unified approach to global program optimization _by Gary A. Kildall_
 - [ ] Automatic Construction of Sparse Data Flow Evaluation Graphs _by Ron Cytron et al_
 - [ ] Bidirectional Data Flow Analysis : Myths and Reality _by Uday P. Khedker and Dhananjay M. Dhamdhere_
+- [X] Bitwise: Optimizing Bitwidths Using Data-Range Propagation _by Mark William Stephenson_
 - [ ] Combining Model Checking and Data-Flow Analysis by _Dirk Beyer, Sumit Gulwani, and David A. Schmidt_
 - [X] Computing Dominators and Dominance Frontiers _by Preston Briggs_
 - [X] Computing Liveness Sets for SSA-Form Programs _by Florian Brandner et al_
@@ -60,7 +61,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [X] In Defense of Unsoundness _by Ben Livshits et al_
 - [ ] Infeasible Paths Detection Using Static Analysis _by Burhan Barhoush and Izzat Alsmadi_
 - [ ] Interference Graphs for Procedures in Static Single Information Form are Interval Graphs _by Philip Brisk and Majid Sarrafzadeh_
-- [ ] Introduction to Abstract Interpretation _by Bruno Blanchet_
+- [X] Introduction to Abstract Interpretation _by Bruno Blanchet_
 - [ ] Introduction to set constraint-based program analysis _by Alexander Aiken_
 - [ ] Making Context-sensitive Points-to Analysis with Heap Cloning Practical For The Real World by _Chris Lattner et al_
 - [ ] Memory SSA - A Unified Approach for Sparsely Representing Memory Operations _by Diego Novillo_
