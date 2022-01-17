@@ -63,6 +63,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Interference Graphs for Procedures in Static Single Information Form are Interval Graphs _by Philip Brisk and Majid Sarrafzadeh_
 - [X] Introduction to Abstract Interpretation _by Bruno Blanchet_
 - [ ] Introduction to set constraint-based program analysis _by Alexander Aiken_
+- [X] Lessons from Building Static Analysis Tools at Google  _by Caitlin Sadowski et al_
 - [ ] Making Context-sensitive Points-to Analysis with Heap Cloning Practical For The Real World by _Chris Lattner et al_
 - [ ] Memory SSA - A Unified Approach for Sparsely Representing Memory Operations _by Diego Novillo_
 - [X] Modern Code Review: A Case Study at Google _by Caitlin Sadowski et al_
