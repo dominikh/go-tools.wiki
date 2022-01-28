@@ -85,6 +85,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Rethinking Soot for Summary-Based Whole-Program Analysis _by Dacong Yan et al_
 - [X] SafeStrings - Representing Strings as Structured Data _by David Kelly et al_
 - [ ] SAIL: Static Analysis Intermediate Language with a Two-Level Representation _by Isil Dillig et al_
+- [X] Scalable and precise range analysis on the interval lattice _by Raphael Ernani Rodrigues_
 - [ ] Scheduling Series-Parallel Task Graphs to Minimize Peak Memory _by Enver Kayaaslan et al_
 - [X] Shimple: An Investigation of Static Single Assignment Form _by Navindra Umanee_
 - [ ] Simple and Efficient Construction of Static Single Assignment Form _by Matthias Braun et al_
