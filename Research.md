@@ -27,6 +27,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] A Survey of Symbolic Execution Techniques _by Roberto Baldoni et al_
 - [X] At Ease with Your Warnings: The Principles of the Salutogenesis Model Applied to Automatic Static Analysis _by Jan-Peter Ostberg and Stefan Wagner_
 - [X] A unified approach to global program optimization _by Gary A. Kildall_
+- [X] A Propagation Engine for GCC _by Diego Novillo_
 - [ ] Automatic Construction of Sparse Data Flow Evaluation Graphs _by Ron Cytron et al_
 - [ ] Bidirectional Data Flow Analysis : Myths and Reality _by Uday P. Khedker and Dhananjay M. Dhamdhere_
 - [X] Bitwise: Optimizing Bitwidths Using Data-Range Propagation _by Mark William Stephenson_
