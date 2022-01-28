@@ -18,7 +18,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] A CIL Tutorial _by Zachary Anderson_
 - [X] A Dataflow Framework for Java _by Stefan Heule and Charlie Garrett_
 - [X] Adding Static Single Information Form to LLVM _by Andre Luiz Camargos Tavares_
-- [ ] A Fast and Low-Overhead Technique to Secure Programs Against Integer Overflows _by Raphael Ernani Rodrigues et al_
+- [X] A Fast and Low-Overhead Technique to Secure Programs Against Integer Overflows _by Raphael Ernani Rodrigues et al_
 - [ ] An Efficient Method of Computing Static Single Assignment Form _by Ron Cytron et al_
 - [ ] An Incremental Points-to Analysis with CFL-Reachability _by Yi Lu, Lei Shang et al_
 - [ ] An introduction to abstract interpretation _by Samson Abramsky and Chris Hankin_
