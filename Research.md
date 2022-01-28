@@ -80,6 +80,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Polynomial Precise Interval Analysis Revisited _by Thomas Gawlitza et al_
 - [ ] Program Analysis and Specialization for the C Programming Language _by Lars Ole Andersen_
 - [ ] Program Analysis as Constraint Solving _by Sumit Gulwani et al_
+- [ ] Program Analysis using Symbolic Ranges _by Sriram Sankaranarayanan et al_
 - [ ] Range Analysis with Abstract Interpretation _by Yury Markovskiy_
 - [ ] Reachability Queries in Very Large Graphs: A Fast Refined Online Search Approach _by Rene R. Veloso et al_
 - [ ] REIL: A platform-independent intermediate representation of disassembled code for static code analysis _by Thomas Dullien and Sebastian Porst_
