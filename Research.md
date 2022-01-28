@@ -32,6 +32,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Bidirectional Data Flow Analysis : Myths and Reality _by Uday P. Khedker and Dhananjay M. Dhamdhere_
 - [X] Bitwise: Optimizing Bitwidths Using Data-Range Propagation _by Mark William Stephenson_
 - [ ] Combining Model Checking and Data-Flow Analysis by _Dirk Beyer, Sumit Gulwani, and David A. Schmidt_
+- [ ] Compiler Analysis of the Value Ranges for Variables _by William H. Harrison_
 - [X] Computing Dominators and Dominance Frontiers _by Preston Briggs_
 - [X] Computing Liveness Sets for SSA-Form Programs _by Florian Brandner et al_
 - [X] Constant Propagation with Conditional Branches _by Mark N. Wegman and F. Kenneth Zadeck_
@@ -62,6 +63,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [X] In Defense of Unsoundness _by Ben Livshits et al_
 - [ ] Infeasible Paths Detection Using Static Analysis _by Burhan Barhoush and Izzat Alsmadi_
 - [ ] Interference Graphs for Procedures in Static Single Information Form are Interval Graphs _by Philip Brisk and Majid Sarrafzadeh_
+- [ ] Interprocedural Symbolic Range Propagation for Optimizing Compilers _by Hansang Bae and Rudolf Eigenmann_
 - [X] Introduction to Abstract Interpretation _by Bruno Blanchet_
 - [ ] Introduction to set constraint-based program analysis _by Alexander Aiken_
 - [X] Lessons from Building Static Analysis Tools at Google  _by Caitlin Sadowski et al_
