@@ -51,6 +51,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Extended SSA Numbering: Introducing SSA Properties to Languages with Multi-level Pointers _by Christopher Lapkowski and Laurie J. Hendren_
 - [ ] Fast Liveness Checking for SSA-Form Programs _by Benoit Boissinot et al_
 - [X] Finding Dominators in Practice _by Loukas Georgiadis et al_
+- [X] Flow insensitive relational static analysis _by Solène Mirliaz, David Pichardie_
 - [ ] Function Outlining _by Peng Zhao and José Nelson Amaral_
 - [ ] FUZZIFICATION: Anti-Fuzzing Techniques _by Jinho Jung_
 - [ ] Go-Sanitizer: Bug-Oriented Assertion Generation for Golang _by Cong Wang et al_
