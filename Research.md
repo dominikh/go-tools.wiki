@@ -107,6 +107,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [X] Static Single Information Form _by C. Scott Ananian and Martin Rinard_
 - [ ] Static Single Information from a Functional Perspective _by Jeremy Singer_
 - [ ] SVF: Interprocedural Static Value-Flow Analysis in LLVM _by Yulei Sui and Jingling Xue_
+- [ ] Symbolic Bounds Analysis of Pointers, Array Indices, and Accessed Memory Regions _by Radu Rugina and Martin C. Rinard_
 - [ ] Symbolic Execution with Mixed Concrete-Symbolic Solving _by Corina S. Pasareanu et al_
 - [ ] Tainted Flow Analysis on e-SSA-Form Programs _by Andrei Rimsa et al_
 - [X] Taming the Static Analysis Beast _by John Toman and Dan Grossman_
