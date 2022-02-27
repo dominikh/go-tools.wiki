@@ -2,3 +2,4 @@ Collection of links and notes collected while updating Staticcheck to support ty
 
 - Methods on generic types need special considerations when consuming go/types.Info: https://github.com/golang/go/issues/51184 
 - Interfaces are abstract types that define type sets, and the meaning of being `comparable`: griesemer's replies in https://github.com/golang/go/issues/50646
+- Helper package for analyzing generics and maintaining compatibility with Go 1.17: https://pkg.go.dev/golang.org/x/exp/typeparams
