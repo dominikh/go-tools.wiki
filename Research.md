@@ -30,7 +30,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Fast Liveness Checking for SSA-Form Programs _by Benoit Boissinot et al_
 - [ ] Interference Graphs for Procedures in Static Single Information Form are Interval Graphs _by Philip Brisk and Majid Sarrafzadeh_
 - [ ] Memory SSA - A Unified Approach for Sparsely Representing Memory Operations _by Diego Novillo_
-- [ ] Optimization in Static Single Assignment Form
+- [X] Optimization in Static Single Assignment Form
 - [X] Shimple: An Investigation of Static Single Assignment Form _by Navindra Umanee_
 - [ ] Simple and Efficient Construction of Static Single Assignment Form _by Matthias Braun et al_
 - [ ] Single-Pass Generation of Static Single-Assignment Form for Structured Languages _by Marc M. Brandis and Hanspeter Mössenböck_
