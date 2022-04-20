@@ -133,7 +133,7 @@ This is a list of papers, talks and similar research on static analysis.
 
 ## Books
 
-- [ ] Static Program Analysis _by Anders Møller and Michael I. Schwartzbach_
+- [X] Static Program Analysis _by Anders Møller and Michael I. Schwartzbach_
 - [X] Static Single Assignment Book _by lots of authors_
 - [ ] Value-Range Analysis of C Programs _by Axel Simon_
 - [ ] Data Flow Analysis - Theory and Practice _by Uday P. Khedker et al_
