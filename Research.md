@@ -145,3 +145,4 @@ This is a list of papers, talks and similar research on static analysis.
 - [X] [Easy Abstract Interpretation with SPARTA _by Arnaud Venet and Jez Ng_](https://www.youtube.com/watch?v=_fA7vkVJhF8)
 - [X] [Finding bugs without running or even looking at code _by Jay Parlar_](https://www.youtube.com/watch?v=FvNRlE4E9QQ)
 - [X] [Parser Parser Combinators for Program Transformation _by Rijnard van Tonder_](https://www.youtube.com/watch?v=JMZLBB_BFNg)
+- [X] [Data Flow Analysis in IntelliJ IDEA: How the IDE Perceives Your Code _by Tagir Valeev_](https://www.youtube.com/watch?v=xOgGhF4OB3U)
