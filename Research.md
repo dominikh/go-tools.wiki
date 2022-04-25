@@ -100,6 +100,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Online algorithms for partially ordered sets _by Mikko Herranen_
 - [ ] On Loops, Dominators, and Dominance Frontiers _by G. Ramalingam_
 - [ ] On the Impact of Programming Languages on Code Quality
+- [X] Path-Sensitive Analysis Using Edge Strings _by Armand Navabi et al_
 - [X] Path-Sensitive Data Flow Analysis Simplified _by Kirsten Winter et al_
 - [ ] Path-Tree: An Efficient Reachability Indexing Scheme for Large Directed Graphs _by Ruoming Jin et al_
 - [ ] Polynomial Precise Interval Analysis Revisited _by Thomas Gawlitza et al_
