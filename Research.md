@@ -114,6 +114,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [X] Scalable and precise range analysis on the interval lattice _by Raphael Ernani Rodrigues_
 - [ ] Scheduling Series-Parallel Task Graphs to Minimize Peak Memory _by Enver Kayaaslan et al_
 - [ ] Sound Control-Flow Graph Extraction for Java Programs with Exceptions _by Afshin Amighi et al_
+- [X] Sparse Analysis of Variable Path Predicates Based Upon SSA-Form _by Thomas S. Heinze and Wolfram Amme_
 - [X] Sparse Bidirectional DataFlow Analysis as a Basis for Type Inference _by Jeremy Singer_
 - [X] Sparse Dataflow Analysis with Pointers and Reachability _by Magnus Madsen and Anders Møller_
 - [x] Speed and Precision in Range Analysis _by Victor Hugo Sperle Campos et al_
