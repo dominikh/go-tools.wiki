@@ -136,6 +136,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Further Steps Down The Wrong Path: Improving the Bit-Blasting of Multiplication _by Martin Brain_
 - [ ] Control-Flow Analysis with SAT Solvers _by Steven Lyde and Matthew Might_
 - [ ] DPVIS– A Tool to Visualize the Structure of SAT Instances _by Carsten Sinz and Edda-Maria Dieringer_
+- [ ] Beaver: An SMT Solver for Quantifier-free Bit-vector Logic _by Rhishikesh Shrikant Limaye and Sanjit A. Seshia_
 
 ## Books
 
