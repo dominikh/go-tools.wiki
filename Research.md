@@ -66,10 +66,8 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Compiler Analysis of the Value Ranges for Variables _by William H. Harrison_
 - [X] Computing Dominators and Dominance Frontiers _by Preston Briggs_
 - [X] Constant Propagation with Conditional Branches _by Mark N. Wegman and F. Kenneth Zadeck_
-- [ ] Control-Flow Analysis with SAT Solvers _by Steven Lyde and Matthew Might_
 - [ ] Datalog for Static Analysis _by Ben Greenman_
 - [X] Debugging Static Analysis _by Lisa Nguyen Quang Do et al_
-- [ ] DPVIS– A Tool to Visualize the Structure of SAT Instances _by Carsten Sinz and Edda-Maria Dieringer_
 - [ ] DUCKEE GO: Dynamic and User-friendly ConcoliK Execution Engine in GO _by Christopher Shao et al_
 - [ ] Efficient and Effective Handling of Exceptions in Java Points-To Analysis _by George Kastrinis and Yannis Smaragdakis_
 - [ ] Efficient Graph Reachability Query Answering using Tree Decomposition _by Fang Wei_
@@ -132,6 +130,12 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] Using Static-Single-Information-Form for SCAD code generation _by Alexander Schneiders_
 - [ ] What Developers Want and Need from Program Analysis: An Empirical Study _by Maria Christakis and Christian Bird_
 - [ ] Why Don't Software Developers Use Static Analysis Tools to Find Bugs? _by Brittany Johnson et al_
+
+### SAT, SMT
+
+- [ ] Further Steps Down The Wrong Path: Improving the Bit-Blasting of Multiplication _by Martin Brain_
+- [ ] Control-Flow Analysis with SAT Solvers _by Steven Lyde and Matthew Might_
+- [ ] DPVIS– A Tool to Visualize the Structure of SAT Instances _by Carsten Sinz and Edda-Maria Dieringer_
 
 ## Books
 
