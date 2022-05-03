@@ -134,8 +134,8 @@ This is a list of papers, talks and similar research on static analysis.
 ### SAT, SMT
 
 - [X] [Analyzing Programs with Z3](https://www.youtube.com/watch?v=ruNFcH-KibY) _by Tikhon Jelvis_
-- [ ] Bitvectors in SMT-RAT and their application to integer arithmetics _by Andreas Krüger_
 - [X] Beaver: An SMT Solver for Quantifier-free Bit-vector Logic _by Rhishikesh Shrikant Limaye and Sanjit A. Seshia_
+- [ ] Bitvectors in SMT-RAT and their application to integer arithmetics _by Andreas Krüger_
 - [ ] Control-Flow Analysis with SAT Solvers _by Steven Lyde and Matthew Might_
 - [ ] DPVIS– A Tool to Visualize the Structure of SAT Instances _by Carsten Sinz and Edda-Maria Dieringer_
 - [ ] Further Steps Down The Wrong Path: Improving the Bit-Blasting of Multiplication _by Martin Brain_
