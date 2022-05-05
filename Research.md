@@ -133,7 +133,6 @@ This is a list of papers, talks and similar research on static analysis.
 
 ### SAT, SMT
 
-- [X] [Analyzing Programs with Z3](https://www.youtube.com/watch?v=ruNFcH-KibY) _by Tikhon Jelvis_
 - [X] Beaver: An SMT Solver for Quantifier-free Bit-vector Logic _by Rhishikesh Shrikant Limaye and Sanjit A. Seshia_
 - [ ] Bitvectors in SMT-RAT and their application to integer arithmetics _by Andreas Krüger_
 - [ ] Control-Flow Analysis with SAT Solvers _by Steven Lyde and Matthew Might_
@@ -151,8 +150,9 @@ This is a list of papers, talks and similar research on static analysis.
 
 ## Talks
 
+- [X] [Analyzing Programs with Z3](https://www.youtube.com/watch?v=ruNFcH-KibY) _by Tikhon Jelvis_
 - [X] [Clang MapReduce -- Automatic C++ Refactoring at Google Scale](https://www.youtube.com/watch?v=mVbDzTM21BQ)
+- [X] [Data Flow Analysis in IntelliJ IDEA: How the IDE Perceives Your Code _by Tagir Valeev_](https://www.youtube.com/watch?v=xOgGhF4OB3U)
 - [X] [Easy Abstract Interpretation with SPARTA _by Arnaud Venet and Jez Ng_](https://www.youtube.com/watch?v=_fA7vkVJhF8)
 - [X] [Finding bugs without running or even looking at code _by Jay Parlar_](https://www.youtube.com/watch?v=FvNRlE4E9QQ)
 - [X] [Parser Parser Combinators for Program Transformation _by Rijnard van Tonder_](https://www.youtube.com/watch?v=JMZLBB_BFNg)
-- [X] [Data Flow Analysis in IntelliJ IDEA: How the IDE Perceives Your Code _by Tagir Valeev_](https://www.youtube.com/watch?v=xOgGhF4OB3U)
