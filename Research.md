@@ -139,7 +139,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] DPVIS– A Tool to Visualize the Structure of SAT Instances _by Carsten Sinz and Edda-Maria Dieringer_
 - [ ] Further Steps Down The Wrong Path: Improving the Bit-Blasting of Multiplication _by Martin Brain_
 - [X] LLBMC: Bounded Model Checking of C and C++ Programs Using a Compiler IR _by Florian Merz, Stephan Falke, and Carsten Sinz_
-
+- [X] SMT Solving for Arithmetic Theories: Theory and Tool Support _by Erika Abraham and Gereon Kremer_
 
 ## Books
 
