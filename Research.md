@@ -126,6 +126,7 @@ This is a list of papers, talks and similar research on static analysis.
 - [ ] The Design and Implementation of a Non-Iterative Range Analysis Algorithm on a Production Compiler _by Douglas do Couto Teixeira and Fernando Magno Quintao Pereira_
 - [X] The LLVM Instruction Set and Compilation Strategy _by Chris Lattner and Vikram Adve_
 - [ ] The new intraprocedural Scalar Replacement of Aggregates _by Martin Jambor_
+- [ ] Translation Validation for the LLVM Compiler _by Kevin Jacobus de Vos_
 - [X] Tricorder: Building a Program Analysis Ecosystem _by Caitlin Sadowski et al_
 - [ ] Using Static-Single-Information-Form for SCAD code generation _by Alexander Schneiders_
 - [ ] What Developers Want and Need from Program Analysis: An Empirical Study _by Maria Christakis and Christian Bird_
